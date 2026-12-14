@@ -1,0 +1,82 @@
+fps10_bg5_seed3_sub1: recall 0.96  rmse 5 nm (2.01x theory)  pure tracks 0.95  coverage 0.90  accuracy 0.947  AUC 0.945
+     fps10_bg5_seed3: recall 0.95  rmse 9 nm (3.51x theory)  pure tracks 0.975  coverage 0.92  accuracy 0.769  AUC 0.868
+     fps10_bg5_seed4: recall 0.95  rmse 9 nm (3.51x theory)  pure tracks 0.951  coverage 0.90  accuracy 0.923  AUC 0.992
+fps10_bg5_seed2_sub1: recall 0.91  rmse 7 nm (2.63x theory)  pure tracks 0.951  coverage 0.85  accuracy 0.821  AUC 0.913
+     fps10_bg5_seed2: recall 0.92  rmse 10 nm (3.91x theory)  pure tracks 0.9  coverage 0.82  accuracy 0.889  AUC 0.978
+fps10_bg5_seed4_sub1: recall 0.94  rmse 6 nm (2.22x theory)  pure tracks 0.9  coverage 0.83  accuracy 0.972  AUC 1.0
+     fps10_bg5_seed0: recall 0.94  rmse 10 nm (3.75x theory)  pure tracks 0.875  coverage 0.81  accuracy 0.943  AUC 0.984
+     fps10_bg5_seed1: recall 0.94  rmse 10 nm (3.66x theory)  pure tracks 1.0  coverage 0.91  accuracy 0.907  AUC 0.958
+fps10_bg5_seed1_sub1: recall 0.94  rmse 7 nm (2.72x theory)  pure tracks 0.952  coverage 0.89  accuracy 0.8  AUC 0.902
+fps10_bg5_seed0_sub1: recall 0.97  rmse 4 nm (1.57x theory)  pure tracks 1.0  coverage 0.96  accuracy 0.951  AUC 0.974
+fps30_bg5_seed1_sub1: recall 0.94  rmse 8 nm (1.48x theory)  pure tracks 1.0  coverage 0.90  accuracy 0.857  AUC 0.918
+fps30_bg5_seed0_sub1: recall 0.96  rmse 8 nm (1.48x theory)  pure tracks 0.977  coverage 0.92  accuracy 0.881  AUC 0.944
+     fps30_bg5_seed3: recall 0.95  rmse 8 nm (1.55x theory)  pure tracks 1.0  coverage 0.94  accuracy 0.951  AUC 0.969
+     fps30_bg5_seed4: recall 0.95  rmse 8 nm (1.62x theory)  pure tracks 1.0  coverage 0.93  accuracy 0.881  AUC 0.959
+     fps30_bg5_seed2: recall 0.92  rmse 9 nm (1.79x theory)  pure tracks 0.953  coverage 0.88  accuracy 0.902  AUC 0.962
+fps30_bg5_seed4_sub1: recall 0.95  rmse 7 nm (1.38x theory)  pure tracks 0.953  coverage 0.90  accuracy 1.0  AUC 1.0
+fps30_bg5_seed3_sub1: recall 0.94  rmse 8 nm (1.52x theory)  pure tracks 0.976  coverage 0.89  accuracy 0.878  AUC 0.964
+fps30_bg5_seed2_sub1: recall 0.92  rmse 9 nm (1.73x theory)  pure tracks 0.884  coverage 0.80  accuracy 0.947  AUC 0.983
+     fps30_bg5_seed0: recall 0.93  rmse 8 nm (1.56x theory)  pure tracks 0.951  coverage 0.85  accuracy 0.872  AUC 0.895
+     fps30_bg5_seed1: recall 0.94  rmse 9 nm (1.69x theory)  pure tracks 0.93  coverage 0.82  accuracy 0.95  AUC 0.965
+fps100_bg5_seed2_sub1: recall 0.90  rmse 18 nm (1.38x theory)  pure tracks 0.95  coverage 0.80  accuracy 0.921  AUC 0.969
+    fps100_bg5_seed3: recall 0.93  rmse 17 nm (1.32x theory)  pure tracks 1.0  coverage 0.88  accuracy 0.889  AUC 0.966
+    fps100_bg5_seed4: recall 0.90  rmse 18 nm (1.38x theory)  pure tracks 0.909  coverage 0.79  accuracy 0.9  AUC 0.982
+    fps100_bg5_seed2: recall 0.89  rmse 18 nm (1.4x theory)  pure tracks 0.976  coverage 0.80  accuracy 0.875  AUC 0.896
+fps100_bg5_seed3_sub1: recall 0.94  rmse 17 nm (1.32x theory)  pure tracks 0.976  coverage 0.89  accuracy 0.829  AUC 0.86
+fps100_bg5_seed4_sub1: recall 0.93  rmse 17 nm (1.33x theory)  pure tracks 0.976  coverage 0.88  accuracy 0.902  AUC 0.94
+    fps100_bg5_seed0: recall 0.91  rmse 17 nm (1.35x theory)  pure tracks 0.978  coverage 0.84  accuracy 0.773  AUC 0.858
+    fps100_bg5_seed1: recall 0.91  rmse 18 nm (1.37x theory)  pure tracks 1.0  coverage 0.84  accuracy 0.854  AUC 0.943
+fps100_bg5_seed0_sub1: recall 0.92  rmse 17 nm (1.34x theory)  pure tracks 0.933  coverage 0.78  accuracy 0.881  AUC 0.938
+fps100_bg5_seed1_sub1: recall 0.93  rmse 17 nm (1.34x theory)  pure tracks 1.0  coverage 0.83  accuracy 0.894  AUC 0.937
+fps300_bg5_seed0_sub1: recall 0.04  rmse 35 nm (1.04x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+    fps300_bg5_seed0: recall 0.04  rmse 36 nm (1.09x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps300_bg5_seed1_sub1: recall 0.04  rmse 36 nm (1.1x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+    fps300_bg5_seed1: recall 0.04  rmse 35 nm (1.07x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps300_bg5_seed2_sub1: recall 0.05  rmse 35 nm (1.05x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps300_bg5_seed3_sub1: recall 0.04  rmse 34 nm (1.02x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps300_bg5_seed4_sub1: recall 0.04  rmse 34 nm (1.03x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+    fps300_bg5_seed4: recall 0.04  rmse 35 nm (1.06x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+    fps300_bg5_seed3: recall 0.04  rmse 36 nm (1.09x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+    fps300_bg5_seed2: recall 0.04  rmse 36 nm (1.08x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps10_bg20_seed4_sub1: recall 0.94  rmse 6 nm (1.88x theory)  pure tracks 0.875  coverage 0.81  accuracy 0.971  AUC 1.0
+    fps10_bg20_seed2: recall 0.92  rmse 11 nm (3.47x theory)  pure tracks 0.949  coverage 0.86  accuracy 0.919  AUC 0.994
+fps10_bg20_seed2_sub1: recall 0.91  rmse 8 nm (2.36x theory)  pure tracks 0.85  coverage 0.79  accuracy 0.824  AUC 0.945
+    fps10_bg20_seed3: recall 0.95  rmse 10 nm (3.11x theory)  pure tracks 0.975  coverage 0.92  accuracy 0.821  AUC 0.88
+    fps10_bg20_seed4: recall 0.95  rmse 10 nm (2.96x theory)  pure tracks 0.976  coverage 0.93  accuracy 0.95  AUC 0.993
+fps10_bg20_seed3_sub1: recall 0.96  rmse 6 nm (1.89x theory)  pure tracks 0.929  coverage 0.88  accuracy 0.949  AUC 0.947
+fps10_bg20_seed0_sub1: recall 0.97  rmse 5 nm (1.47x theory)  pure tracks 0.976  coverage 0.93  accuracy 0.925  AUC 0.968
+fps10_bg20_seed1_sub1: recall 0.94  rmse 8 nm (2.38x theory)  pure tracks 0.929  coverage 0.86  accuracy 0.821  AUC 0.915
+    fps10_bg20_seed1: recall 0.94  rmse 10 nm (3.13x theory)  pure tracks 0.952  coverage 0.87  accuracy 0.95  AUC 0.985
+    fps10_bg20_seed0: recall 0.94  rmse 10 nm (3.17x theory)  pure tracks 0.902  coverage 0.84  accuracy 0.919  AUC 0.982
+    fps30_bg20_seed1: recall 0.94  rmse 11 nm (1.48x theory)  pure tracks 0.955  coverage 0.85  accuracy 0.976  AUC 1.0
+    fps30_bg20_seed0: recall 0.93  rmse 11 nm (1.43x theory)  pure tracks 0.951  coverage 0.85  accuracy 0.897  AUC 0.921
+fps30_bg20_seed0_sub1: recall 0.96  rmse 10 nm (1.33x theory)  pure tracks 0.977  coverage 0.92  accuracy 0.907  AUC 0.955
+fps30_bg20_seed1_sub1: recall 0.94  rmse 10 nm (1.35x theory)  pure tracks 0.976  coverage 0.87  accuracy 0.927  AUC 0.954
+    fps30_bg20_seed2: recall 0.93  rmse 12 nm (1.56x theory)  pure tracks 0.929  coverage 0.85  accuracy 0.897  AUC 0.961
+fps30_bg20_seed4_sub1: recall 0.95  rmse 9 nm (1.25x theory)  pure tracks 0.976  coverage 0.89  accuracy 1.0  AUC 1.0
+    fps30_bg20_seed4: recall 0.95  rmse 11 nm (1.47x theory)  pure tracks 0.976  coverage 0.91  accuracy 0.902  AUC 0.976
+    fps30_bg20_seed3: recall 0.95  rmse 11 nm (1.42x theory)  pure tracks 0.976  coverage 0.92  accuracy 0.975  AUC 0.993
+fps30_bg20_seed2_sub1: recall 0.92  rmse 11 nm (1.44x theory)  pure tracks 0.929  coverage 0.84  accuracy 0.897  AUC 0.958
+fps30_bg20_seed3_sub1: recall 0.94  rmse 10 nm (1.34x theory)  pure tracks 1.0  coverage 0.91  accuracy 0.833  AUC 0.931
+fps100_bg20_seed1_sub1: recall 0.50  rmse 26 nm (1.21x theory)  pure tracks 1.0  coverage 0.07  accuracy 0.778  AUC 0.825
+fps100_bg20_seed0_sub1: recall 0.50  rmse 26 nm (1.2x theory)  pure tracks 0.929  coverage 0.12  accuracy 0.846  AUC 0.893
+   fps100_bg20_seed2: recall 0.48  rmse 28 nm (1.28x theory)  pure tracks 0.9  coverage 0.06  accuracy 0.778  AUC 0.889
+   fps100_bg20_seed4: recall 0.48  rmse 27 nm (1.24x theory)  pure tracks 0.857  coverage 0.04  accuracy 0.833  AUC nan
+   fps100_bg20_seed3: recall 0.50  rmse 27 nm (1.24x theory)  pure tracks 1.0  coverage 0.07  accuracy 0.5  AUC 0.667
+fps100_bg20_seed3_sub1: recall 0.52  rmse 26 nm (1.22x theory)  pure tracks 1.0  coverage 0.08  accuracy 0.9  AUC 0.84
+fps100_bg20_seed2_sub1: recall 0.50  rmse 27 nm (1.26x theory)  pure tracks 0.929  coverage 0.11  accuracy 0.846  AUC 0.905
+   fps100_bg20_seed1: recall 0.49  rmse 27 nm (1.26x theory)  pure tracks 1.0  coverage 0.07  accuracy 0.444  AUC 0.6
+   fps100_bg20_seed0: recall 0.48  rmse 27 nm (1.24x theory)  pure tracks 1.0  coverage 0.06  accuracy 0.714  AUC 0.833
+fps100_bg20_seed4_sub1: recall 0.50  rmse 27 nm (1.23x theory)  pure tracks 1.0  coverage 0.07  accuracy 0.75  AUC 0.625
+   fps300_bg20_seed1: recall 0.01  rmse 46 nm (0.73x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+   fps300_bg20_seed0: recall 0.01  rmse 44 nm (0.71x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps300_bg20_seed1_sub1: recall 0.01  rmse 48 nm (0.77x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps300_bg20_seed0_sub1: recall 0.01  rmse 45 nm (0.73x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+   fps300_bg20_seed2: recall 0.01  rmse 47 nm (0.75x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+   fps300_bg20_seed3: recall 0.01  rmse 45 nm (0.73x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+   fps300_bg20_seed4: recall 0.01  rmse 44 nm (0.7x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps300_bg20_seed4_sub1: recall 0.01  rmse 47 nm (0.76x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps300_bg20_seed3_sub1: recall 0.01  rmse 46 nm (0.74x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+fps300_bg20_seed2_sub1: recall 0.01  rmse 47 nm (0.76x theory)  pure tracks nan  coverage 0.00  accuracy nan  AUC nan
+
+Saved /Users/tommyge/Downloads/暑期科研/utrip-tracking-exercise/results/metrics.csv

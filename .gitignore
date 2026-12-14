@@ -1,0 +1,9 @@
+data/
+.venv/
+__pycache__/
+# per-condition intermediate files (regenerate with track.py)
+results/detections_*.csv
+results/tracks_*.csv
+# personal planning notes
+PLAN.zh-CN.md
+notes.md

@@ -1,0 +1,5 @@
+numpy
+scipy
+pandas
+matplotlib
+trackpy   # needed from day 2 (detection and linking)
